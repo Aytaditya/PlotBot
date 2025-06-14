@@ -2,6 +2,8 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from rag_pipeline import run_rag
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.add_middleware(
